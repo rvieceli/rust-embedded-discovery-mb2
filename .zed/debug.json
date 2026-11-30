@@ -1,0 +1,28 @@
+[
+  {
+    "label": "Embedded GDB",
+    "adapter": "GDB",
+    "request": "launch",
+    "gdb_path": "/usr/local/bin/arm-none-eabi-gdb",
+    // "build": {
+    //   "command": "cargo",
+    //   "args": ["build", "--example", "$ZED_STEM"],
+    // },
+    "program": "$ZED_WORKTREE_ROOT/target/thumbv7em-none-eabihf/debug/examples/$ZED_STEM",
+    // "tcp_connection": {
+    //   "host": "127.0.0.1",
+    //   "port": 1337,
+    // },
+    "gdb_args": [
+      "--readnow",
+      "-ex",
+      "file $ZED_WORKTREE_ROOT/target/thumbv7em-none-eabihf/debug/examples/$ZED_STEM",
+      "-ex",
+      "target remote 127.0.0.1:1337",
+      // "-ex",
+      // "monitor reset halt",
+      // "-ex",
+      // "load",
+    ],
+  },
+]

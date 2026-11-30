@@ -1,0 +1,21 @@
+[default.general]
+chip = "nRF52833_xxAA"
+
+[default.rtt]
+enabled = false
+
+[default.gdb]
+enabled = false
+
+[default.reset]
+halt_afterwards = false
+
+[with_rtt.rtt]
+enabled = true
+
+[with_gdb.gdb]
+enabled = true
+gdb_connection_string = "127.0.0.1:1337"
+
+[with_gdb.reset]
+halt_afterwards = true
